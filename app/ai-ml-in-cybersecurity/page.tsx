@@ -7,5 +7,5 @@ export const metadata = genPageMetadata({
 })
 
 export default function AiMlInCybersecurityPage() {
-  return <ProfileForm />
+  return <ProfileForm programName="AI/ML in Cybersecurity" />
 }

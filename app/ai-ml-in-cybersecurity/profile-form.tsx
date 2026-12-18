@@ -1,6 +1,7 @@
 'use client'
 
 import { FormEvent, useState } from 'react'
+import Link from 'next/link'
 import styles from './profile-form.module.css'
 
 const steps = ['Eligibility', 'Email', 'Profile', 'Review']
@@ -23,7 +24,7 @@ function getProfileUrl(value: string): URL | null {
   }
 }
 
-export default function ProfileForm() {
+export default function ProfileForm({ programName }: { programName: string }) {
   const [profile, setProfile] = useState('')
   const [submittedUrl, setSubmittedUrl] = useState<string | null>(null)
   const [showError, setShowError] = useState(false)
@@ -80,14 +81,14 @@ export default function ProfileForm() {
             ⚠
           </span>
           <p>
-            Applications for AI/ML in Cybersecurity are reviewed individually. Your profile page
-            helps confirm your institutional affiliation. A link entered here is not a verified
-            status; final eligibility is confirmed after review.
+            Applications for {programName} are reviewed individually. The capacity notice for other
+            fields does not confirm availability here. Your profile page helps establish
+            institutional affiliation; final eligibility and pricing are confirmed by the provider.
           </p>
         </div>
 
         <div className={styles.intro}>
-          <p className={styles.eyebrow}>AI/ML in Cybersecurity</p>
+          <p className={styles.eyebrow}>{programName}</p>
           <h1>{isReview ? 'Review your profile link' : 'Link your institutional profile'}</h1>
           <p className={styles.description}>
             {isReview
@@ -155,6 +156,18 @@ export default function ProfileForm() {
             </button>
           </form>
         )}
+        <p className={styles.otherProgram}>
+          {programName === 'Cybersecurity' ? (
+            <>
+              Also working in AI/ML?{' '}
+              <Link href="/ai-ml-in-cybersecurity">View AI/ML in Cybersecurity</Link>
+            </>
+          ) : (
+            <>
+              Focused on cybersecurity? <Link href="/cybersecurity">View Cybersecurity</Link>
+            </>
+          )}
+        </p>
       </div>
     </div>
   )
