@@ -44,7 +44,9 @@ export default function AiMlInCybersecurityPage() {
         <Window title="researcher" meta="OmniCTF" bodyClassName="p-6 sm:p-8">
           <section id="marasescu-mihnea-luca" className="scroll-mt-24">
             <h2 className="text-fg text-xl font-semibold sm:text-2xl">Marasescu Mihnea-Luca</h2>
-            <p className="text-dim mt-2">AI/ML &amp; Cybersecurity Researcher</p>
+            <p className="text-dim mt-2">
+              Principal Investigator — AI/ML &amp; Cybersecurity Research
+            </p>
             <a
               href="mailto:team@omnictf.com"
               className="text-accent mt-2 inline-block hover:underline"
