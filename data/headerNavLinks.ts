@@ -5,6 +5,7 @@ const headerNavLinks = [
   { href: '/blog', title: 'Blog' },
   { href: '/members', title: 'Members' },
   { href: '/results', title: 'Results' },
+  { href: '/ai-ml-in-cybersecurity', title: 'AI/ML in Cybersecurity' },
 ]
 
 export default headerNavLinks
