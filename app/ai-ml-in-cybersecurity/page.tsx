@@ -29,53 +29,76 @@ export default function AiMlInCybersecurityPage() {
           AI/ML in Cybersecurity
         </h1>
         <p className="text-dim mt-6 max-w-[72ch] text-sm leading-relaxed sm:text-base">
-          OmniCTF brings AI topics into a practical cybersecurity setting. We connect discussion of
-          AI tools with the hands-on problem solving, technical scrutiny, and peer learning at the
-          heart of our capture-the-flag event.
+          At OmniCTF, we work with LilaFold to explore how small machine learning models can help
+          defenders spot suspicious activity on Linux systems.
         </p>
-        <p className="text-dim mt-4 max-w-[72ch] text-sm leading-relaxed sm:text-base">
-          We are doing AI/ML in cybersecurity in collaboration with{' '}
-          <a
-            href="https://lilafold.io/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-accent hover:underline"
-          >
-            LilaFold
-          </a>
-          .
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link
-            href="/#workshops-speakers"
-            className="bg-accent text-accent-ink hover:bg-accent-strong inline-flex items-center gap-2 rounded px-4 py-2.5 text-sm font-semibold transition-colors"
-          >
-            See the workshop <ArrowRight className="h-4 w-4" aria-hidden />
-          </Link>
-          <Link
-            href="/cybersecurity"
-            className="border-line-strong text-fg hover:border-accent inline-flex items-center rounded border px-4 py-2.5 text-sm transition-colors"
-          >
-            Our cybersecurity work
-          </Link>
-        </div>
-      </Window>
-
-      <Window title="collaboration" meta="OmniCTF × LilaFold" bodyClassName="p-6 sm:p-8">
-        <p className="text-mute text-xs tracking-widest uppercase">AI/ML in cybersecurity</p>
-        <h2 className="text-fg mt-3 text-xl font-semibold sm:text-2xl">Working with LilaFold</h2>
-        <p className="text-dim mt-3 max-w-[70ch] text-sm leading-relaxed">
-          OmniCTF is doing AI/ML in cybersecurity in collaboration with LilaFold. This work sits
-          alongside our public security workshops, challenges, and technical writeups.
-        </p>
-        <a
-          href="https://lilafold.io/"
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          href="/cybersecurity"
           className="text-accent mt-5 inline-flex items-center gap-2 text-sm hover:underline"
         >
-          Visit lilafold.io <ArrowUpRight className="h-4 w-4" aria-hidden />
-        </a>
+          Our cybersecurity work <ArrowRight className="h-4 w-4" aria-hidden />
+        </Link>
+      </Window>
+
+      <div className="grid gap-3 lg:grid-cols-2">
+        <Window title="researcher" meta="OmniCTF" bodyClassName="p-6 sm:p-8">
+          <section id="marasescu-mihnea-luca" className="scroll-mt-24">
+            <h2 className="text-fg text-xl font-semibold sm:text-2xl">Marasescu Mihnea-Luca</h2>
+            <p className="text-dim mt-2">AI/ML &amp; Cybersecurity Researcher</p>
+            <a
+              href="mailto:team@omnictf.com"
+              className="text-accent mt-2 inline-block hover:underline"
+            >
+              team@omnictf.com
+            </a>
+            <h3 className="text-mute mt-6 text-xs tracking-widest uppercase">Published CVEs</h3>
+            <ul className="text-accent mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {['CVE-2026-39903', 'CVE-2026-39921', 'CVE-2026-39922'].map((id) => (
+                <li key={id}>
+                  <a className="hover:underline" href={`https://www.cve.org/CVERecord?id=${id}`}>
+                    {id}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </Window>
+        <Window title="collaboration" meta="OmniCTF × LilaFold" bodyClassName="p-6 sm:p-8">
+          <h2 className="text-fg text-xl font-semibold sm:text-2xl">LilaFold’s Lala L1-Lite</h2>
+          <p className="text-dim mt-3 max-w-[70ch] text-sm leading-relaxed">
+            Can a model small enough to run on a CPU flag individual steps in an attack? LilaFold
+            tested a model with 3.3 million parameters on Linux hosts in a lab.
+          </p>
+          <div className="text-accent mt-5 flex flex-wrap gap-5 text-sm">
+            <a href="https://lilafold.io/blog/lala-l1/" className="hover:underline">
+              Read the benchmark ↗
+            </a>
+            <a href="https://huggingface.co/LilaFold/lala-l1" className="hover:underline">
+              LilaFold/lala-l1 ↗
+            </a>
+          </div>
+        </Window>
+      </div>
+
+      <Window title="organization" bodyClassName="grid gap-6 p-6 sm:p-8 lg:grid-cols-2">
+        <section>
+          <h2 className="text-mute text-xs tracking-widest uppercase">Operator</h2>
+          <p className="text-dim mt-3 max-w-[65ch] text-sm leading-relaxed">
+            <Link href="/" className="text-accent font-semibold hover:underline">
+              OmniCTF
+            </Link>{' '}
+            is a cybersecurity competition and brand operated by{' '}
+            <strong className="text-fg">ASOCIAȚIA OMNICYBR</strong>, a Romanian nonprofit
+            association.
+          </p>
+        </section>
+        <section>
+          <h2 className="text-mute text-xs tracking-widest uppercase">Registration</h2>
+          <p className="text-dim mt-3 max-w-[65ch] text-sm leading-relaxed">
+            CIF: 55377548 · Registered in the Register of Associations and Foundations under no.
+            85/30.07.2026
+          </p>
+        </section>
       </Window>
 
       <div className="grid gap-3 lg:grid-cols-2">
